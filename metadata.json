@@ -1,0 +1,5 @@
+{
+  "name": "SmartTask AI",
+  "description": "An intelligent task management system featuring AI-driven subtask generation, priority analysis, and productivity visualization using Gemini and Recharts.",
+  "requestFramePermissions": []
+}
